@@ -1,0 +1,20 @@
+# Logs
+*.log
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Arquivos de ambiente (senhas, configs locais)
+.env
+
+# Volumes ou pastas de dados
+db_data/
+mysql/
+phpmyadmin/
+data/
+

@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Rajdhani:wght@400;500;700&display=swap');
+
+:root {
+    --royal-azure: #294fd8ff;
+    --primary-scarlet: #db222aff;
+    --silver: #c9c9c9ff;
+    --silver-2: #a3a3a3ff;
+    --onyx: #151515ff;
+    --frost: #f6f7fb;
+    --radius: 16px;
+    --shadow: 0 18px 40px rgba(21, 21, 21, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Rajdhani', 'Orbitron', 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #ffffff 0%, #f7f8ff 55%, #f4f4f4 100%);
+    color: var(--onyx);
+    min-height: 100vh;
+    padding: 40px 20px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+}
+
+h1 {
+    color: var(--onyx);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.2rem;
+    text-shadow: 0 8px 15px rgba(21, 21, 21, 0.1);
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 14px 26px;
+    color: var(--onyx);
+    border: 1px solid rgba(41, 79, 216, 0.35);
+    border-radius: 999px;
+    letter-spacing: 2px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    background: #ffffff;
+    backdrop-filter: blur(6px);
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 24px rgba(41, 79, 216, 0.12);
+}
+
+.menu a:hover {
+    border-color: var(--royal-azure);
+    color: var(--royal-azure);
+    box-shadow: 0 16px 30px rgba(41, 79, 216, 0.18);
+}
+
+table, form {
+    width: 100%;
+    max-width: 1200px;
+    background: #ffffff;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(21, 21, 21, 0.06);
+    overflow: hidden;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table th {
+    background: var(--royal-azure);
+    color: white;
+    padding: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+table td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(21, 21, 21, 0.05);
+    color: var(--onyx);
+}
+
+table tr:nth-child(even) td {
+    background: var(--frost);
+}
+
+table tr:hover td {
+    background: rgba(41, 79, 216, 0.08);
+}
+
+form {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: 600;
+    color: var(--onyx);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: #fbfbfd;
+    border: 1px solid rgba(21, 21, 21, 0.12);
+    border-radius: 8px;
+    color: var(--onyx);
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--royal-azure);
+    box-shadow: 0 0 0 2px rgba(41, 79, 216, 0.25);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+button {
+    margin-top: 10px;
+    padding: 14px 30px;
+    background: linear-gradient(120deg, var(--royal-azure), var(--primary-scarlet));
+    color: white;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(219, 34, 42, 0.35);
+}
+
+footer {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+    color: var(--silver-2);
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+footer hr {
+    border: none;
+    height: 1px;
+    background: rgba(41, 79, 216, 0.15);
+    margin: 0 0 10px;
+}
