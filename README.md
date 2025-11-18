@@ -8,7 +8,9 @@ A aplicação possui interface responsiva com estética automotiva (azul/escarla
 ---
 
 ## 📸 Demonstração
-> Adicione screenshots aqui (tela de listagem, formulário de OS e dashboard).
+![print1](printProjeto/print1.png)
+![print1](printProjeto/print2.png)
+
 
 ---
 
