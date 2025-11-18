@@ -1,11 +1,11 @@
 <?php
-$host = 'systemOS-db'; // nome do serviço no docker-compose
-$db   = 'crud_db';
-$user = 'spuser';
-$pass = 'teste123';
-$charset = 'utf8mb4';
 
-$dsn = "mysql:host=$host;dbname=$db;charset=$charset";
+$host = getenv('DB_HOST') ?: 'db';
+$db   = getenv('MYSQL_DATABASE') ?: 'crud_db';
+$user = getenv('MYSQL_USER') ?: 'crud_user';
+$pass = getenv('MYSQL_PASSWORD') ?: 'crud_pass';
+
+$dsn = "mysql:host=$host;dbname=$db;charset=utf8mb4";
 
 $options = [
     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
@@ -14,6 +14,6 @@ $options = [
 
 try {
     $pdo = new PDO($dsn, $user, $pass, $options);
-} catch (\PDOException $e) {
-    die('Erro na conexão: ' . $e->getMessage());
+} catch (PDOException $e) {
+    die('Erro na conexão com o banco: ' . $e->getMessage());
 }
